@@ -3,11 +3,7 @@ As for the kick-off from the minor Web Design & Development and the CSS to the R
 - `:empty`
 - `:placeholder-shown`
 
-<iframe height="300" style="width: 100%;" scrolling="no" title="form :(in)valid" src="https://codepen.io/ninadepina/embed/NWBZGGP?default-tab=html%2Cresult" frameborder="no" loading="lazy" allowtransparency="true" allowfullscreen="true">
-  See the Pen <a href="https://codepen.io/ninadepina/pen/NWBZGGP">
-  form :(in)valid</a> by Nina (<a href="https://codepen.io/ninadepina">@ninadepina</a>)
-  on <a href="https://codepen.io">CodePen</a>.
-</iframe>
+See the CodePen [here](https://codepen.io/ninadepina/pen/NWBZGGP)
 
 ---
 
