@@ -8,3 +8,11 @@ This works fine, but doesn't work when you're trying to store the value(as shown
 --print-color: color-mix(in srgb, #eb5d2d 50%, #20b6b4);
 ```
 So I chose to not use it, so I didn't have to throw my whole structure around.
+
+---
+
+## Creating a (mini) pc
+I had all the controls for a control panel but thought it would be a nice addition to add some kind of pc/screen where you could interact with. 
+I started with trying to get a 3D cube, see [here](https://codepen.io/ninadepina/pen/poOdLWR).
+By further tweaking it, I eventually got something that looked somewhat like a pc:
+![start of the pc](https://user-images.githubusercontent.com/89778503/224090763-bfe93ecb-2fe6-4adc-8329-b6a36fe89d9f.png)
