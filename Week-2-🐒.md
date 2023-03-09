@@ -2,9 +2,8 @@ This week I started with the final assignment. I had done some research and came
 ![ideas](https://user-images.githubusercontent.com/89778503/224000456-598dfebd-3de2-4773-82f2-e55bd074a557.png)
 
 Some first sketches I made based on the above designs:
-![sketch1](https://user-i
+![sketch1](https://user-images.githubusercontent.com/89778503/224006154-c45076ff-e7dc-4add-991b-48fade8a50b5.png)
 ![sketch2](https://user-images.githubusercontent.com/89778503/224006179-d8137efb-5509-479a-bdc9-2ed8c8bfd19b.png)
-mages.githubusercontent.com/89778503/224006154-c45076ff-e7dc-4add-991b-48fade8a50b5.png)
 
 I started with experimenting with individual items, as this was my first time trying to make realistic objects. 
 
