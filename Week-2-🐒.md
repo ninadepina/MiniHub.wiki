@@ -12,3 +12,10 @@ I started with experimenting with individual items, as this was my first time tr
 ## Light switch
 I really liked the idea of a light switch, so I started looking up pictures of those and came across one that I thought looked good and would be doable. [see here](https://www.thespruce.com/thmb/QVcQTMJhLb8UIkdT3R8K2gLerBw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/how-to-wire-and-install-single-pole-switches-1152330-hero-c1f0d5c3e39649f58e83f74a85e959eb.jpg)
 I came across a CodePen and started playing with dimensions, shapes and colours. I quickly realised that changing someones work was 1. not really the point of the project and 2. pretty difficult if you wanted the change the colours. [This](https://codepen.io/ninadepina/pen/zYJBExx) was an attempt of mine.
+
+---
+
+## Review
+Points of attention:
+- Creating a clear concept
+- Looking into `color-mix`
