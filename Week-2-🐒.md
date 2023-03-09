@@ -30,6 +30,15 @@ background: radial-gradient(
 );
 ```
 
+Even with this 2D object I wanted it to act as real as possible. I did this by 'turning' the knob a little to far when turning it on. This creates an effect as if the knob falls in place:
+```css
+@keyframes bouncyTurnOn {
+	0% { transform: rotate(0deg); }
+	94% { transform: rotate(93deg); }
+	100% { transform: rotate(90deg); }
+}
+```
+
 ---
 
 ## Review
