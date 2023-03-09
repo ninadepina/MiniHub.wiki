@@ -15,4 +15,5 @@ So I chose to not use it, so I didn't have to throw my whole structure around.
 I had all the controls for a control panel but thought it would be a nice addition to add some kind of pc/screen where you could interact with. 
 I started with trying to get a 3D cube, see [here](https://codepen.io/ninadepina/pen/poOdLWR).
 By further tweaking it, I eventually got something that looked somewhat like a pc:
-![start of the pc](https://user-images.githubusercontent.com/89778503/224090763-bfe93ecb-2fe6-4adc-8329-b6a36fe89d9f.png)
+![start of the pc](https://user-images.githubusercontent.com/89778503/224093230-88b24d69-143d-4718-90db-4cd30696bc9a.png)
+
