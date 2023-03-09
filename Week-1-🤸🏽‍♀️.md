@@ -11,7 +11,7 @@ As for the kick-off from the minor Web Design & Development and the CSS to the R
 
 ---
 
-##Final assignment
+## Final assignment
 For the final assignment, you were able to choose between 4 topics:
 - Modular control panel
 - Interactive firework show
