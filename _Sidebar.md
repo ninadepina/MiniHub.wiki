@@ -5,3 +5,4 @@
 * [Week 4 🎁](https://github.com/ninadepina/css-to-the-rescue-2223/wiki/Week-4-🎁)
 
 * [🎙 Guest speakers](https://github.com/ninadepina/MiniHub/wiki/🎙%EF%B8%8FGuest-speakers)
+*[📊 Reflection](https://github.com/ninadepina/MiniHub/wiki/📊Reflection)
