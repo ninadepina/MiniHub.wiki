@@ -5,3 +5,7 @@
 ---
 
 The trial and errors of creating this project are found in the pages of this wiki and in the ['geklieder' map](https://github.com/ninadepina/MiniHub/tree/main/geklieder)
+
+My learning goals for this project:
+- Experimenting with the `:has` and `:is` selectors (as they're new to me)
+- Creating 3D shapes
